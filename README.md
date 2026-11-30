@@ -13,7 +13,7 @@
       I develop <b>business applications</b> and <b>agentic workflows</b> for companies in the private sector. My focus: internal web applications whose visual frontends are connected to data from external systems, orchestrated through <b>n8n</b> workflows and APIs.<br/><br/>
       I bring <b>several years of experience in process consulting</b>, for example around document management systems, as well as in <b>process modelling</b> and in writing <b>SQL queries</b> for data analysis and process logic.<br/><br/>
       With <b>AI-assisted development</b> (vibe coding) I now have the tools to turn that process know-how directly into software: improving processes and implementing requirements independently of individual software vendors.<br/><br/>
-      Alongside my work, I am currently completing a professional training programme in software development at the <b>Developer Akademie</b>.
+      Alongside my work, I am currently completing professional training in AI automation and software development at the <b>Developer Akademie</b>.
     </td>
   </tr>
 </table>
@@ -42,14 +42,19 @@ Frontend (Lovable · React · Supabase)  ⇄  n8n workflows & AI agents  ⇄  Ex
 
 ## Education
 
-**AI Software Developer – Professional Training** · [Developer Akademie](https://developerakademie.com/bildungsangebote/ki-softwareentwickler/) · *in progress*<br/>
-Certified, part-time programme that combines classic software development with AI: building applications with and without AI tools and integrating AI into business applications, including AI automation.
+Certified, part-time professional training at the **Developer Akademie**. The programme starts with a shared frontend foundation and then splits into specialisations:
 
-- **21 practical projects** across frontend and backend, completed both individually and in teams
-- From responsive websites to complex **business applications** and object-oriented programming
+| Step | Programme | Focus | Status |
+| --- | --- | --- | --- |
+| **1** | **Frontend foundation** | HTML, CSS, JavaScript, REST APIs, Firebase, up to SCSS and TypeScript | *in progress* |
+| **2** | **[AI Automation Engineer](https://developerakademie.com/bildungsangebote/ki-automation/)** *(chosen specialisation)* | Analysing processes, building AI-driven automations with APIs and no-/low-code tools, integrating solutions into existing systems | *next* |
+| **3** | **[AI Software Developer](https://developerakademie.com/bildungsangebote/ki-softwareentwickler/)** | Angular and backend development, integrating AI into business applications | *planned* |
+
+**Why this path?** Automation is where my process consulting background pays off first: understand the workflow, find what is worth automating, then build it. The software development track follows later and adds the depth to build complete custom applications around those workflows.
+
+- Practical projects, completed both individually and in teams
 - Mentoring and code reviews by experienced developers
-
-I apply what I learn directly in my professional work.
+- What I learn goes straight into my professional work
 
 ## Certifications & Training
 
