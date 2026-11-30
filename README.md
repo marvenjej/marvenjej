@@ -1,5 +1,5 @@
 <div align="center">
-  <img style="width:100%" src="https://capsule-render.vercel.app/api?type=rect&height=120&section=header&text=Marven%20Janssen&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=Software%20Developer%20%7C%20Business%20Applications%20%26%20AI%20Automation&descSize=18&descAlignY=72&color=0:1E3A5F,100:2F6690" />
+  <img style="width:100%" src="https://capsule-render.vercel.app/api?type=rect&height=120&section=header&text=Marven%20Janssen&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=Software%20Developer%20%7C%20Business%20Applications%20and%20AI%20Automation&descSize=18&descAlignY=72&color=0:323C42,60:323C42,100:00B28F" />
 </div>
 
 <br/>
@@ -90,3 +90,9 @@ For project enquiries or collaboration, please get in touch via LinkedIn.
 <a href="https://www.linkedin.com/in/marven-janssen-1a8b37204/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
+
+<br/><br/>
+
+<div align="center">
+  <img style="width:100%" src="https://capsule-render.vercel.app/api?type=rect&height=6&section=footer&color=0:00B28F,100:323C42" />
+</div>
